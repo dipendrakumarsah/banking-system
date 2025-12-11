@@ -8,9 +8,9 @@ public class ExistingCustomer extends Main {
         this.main = main;
     }
 
-    private static final String DB_URL = "jdbc:mysql://localhost:3306/banking_data";
-    private static final String DB_USER = "root";
-    private static final String DB_PASSWORD = "Dipendra@1232";
+    private static final String DB_URL = "";
+    private static final String DB_USER = "";
+    private static final String DB_PASSWORD = "";
 
     private static String user1ID;
 
